@@ -23,7 +23,7 @@ A react app to quickly assign credit to contributors by using the **[Contributor
 
 ## 🛠 Usage
 
-The app is still a work in progress, but you can try it here: [https://credit-generator-phi.vercel.app](https://credit-generator-phi.vercel.app)
+Try the app here: [https://www.credit-role-generator.app/](https://www.credit-role-generator.app/)
 
 ---
 
