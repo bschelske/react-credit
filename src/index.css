@@ -355,3 +355,59 @@ button:focus-visible {
     color: #aaa;
   }
 }
+/* Reference content below the generator */
+.about {
+  max-width: 800px;
+  margin: 3rem auto 0;
+  text-align: left;
+}
+
+.about h2 {
+  margin-top: 2.5rem;
+}
+
+.about h3 {
+  font-size: 1.1em;
+  margin-bottom: 0.25rem;
+}
+
+.about p {
+  margin-top: 0;
+}
+
+.about .steps {
+  display: block;
+  list-style: decimal;
+  padding-left: 1.5rem;
+}
+
+.about .steps li {
+  display: list-item;
+  border: none;
+  padding: 0.25rem 0;
+}
+
+.about .example {
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid #444;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.about dt {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.about dd {
+  margin-left: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .about .example {
+    background-color: #2a2a2a;
+    color: rgba(255, 255, 255, 0.87);
+    border-color: #666;
+  }
+}

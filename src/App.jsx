@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ArrowUp, ArrowDown, X } from 'lucide-react';
 import './App.css'
+import About from './About.jsx'
 
 function App() {
   const [names, setNames] = useState(['First Author', 'Second Author']);
@@ -96,8 +97,8 @@ function App() {
 
   return (
     <>
-      <h1>Contributor Role Taxonomy (CRediT) Generator</h1>
-      <p>A simple tool to quickly create CRediT contribution statements for academic papers. <br /> <a href="https://credit.niso.org/" target="_blank" rel="noopener noreferrer">What is CRediT?</a></p>
+      <h1>CRediT Author Statement Generator</h1>
+      <p>A simple tool to quickly create Contributor Role Taxonomy (CRediT) author statements for academic papers. <br /> <a href="https://credit.niso.org/" target="_blank" rel="noopener noreferrer">What is CRediT?</a></p>
       <h3>Instructions</h3>
       <p>Enter the names of contributors, then click on each name to assign roles.</p>
       <div className="container">
@@ -205,6 +206,8 @@ function App() {
           Copy to Clipboard
         </button>
       </div >
+
+      <About />
 
       <div className="footer">
         <p>
